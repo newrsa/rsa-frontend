@@ -1,0 +1,16 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: rsa-frontend
+  title: RSA Frontend
+  description: Legacy/marketing frontend web application
+  annotations:
+    github.com/project-slug: newrsa/rsa-frontend
+  tags:
+    - nextjs
+    - javascript
+spec:
+  type: website
+  lifecycle: production
+  owner: group:default/engineering
+  system: system:default/rsa-core
