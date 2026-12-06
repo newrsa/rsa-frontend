@@ -6,6 +6,7 @@ metadata:
   description: Legacy/marketing frontend web application
   annotations:
     github.com/project-slug: newrsa/rsa-frontend
+    backstage.io/techdocs-ref: dir:.
   tags:
     - nextjs
     - javascript
